@@ -1,4 +1,4 @@
-# Autonomous research status - 2026-11-13 13:15 KST
+# Autonomous research status - 2026-12-23 22:15 KST
 
 Hypotheses: 654 tested (4 errors), 0 passed the full rule, 0 queued. Running BHY over all 650 holdout p-values. Families tested: {'method': 306, 'vol': 63, 'price': 63, 'korea': 54, 'volume': 36, 'funding': 27, 'flow': 27, 'oi': 27, 'cross': 27, 'positioning': 18, 'liq': 2}
 
@@ -73,19 +73,19 @@ Hypotheses: 654 tested (4 errors), 0 passed the full rule, 0 queued. Running BHY
 
 | test | closed | needed | mean net % | CI low % |
 |---|---|---|---|---|
-| F1 Upbit notice | 6 | 15 | +14.91 | +6.54 |
-| F2 pump CNN | 237 | 300 | +2.27 | -0.20 |
-| F3 crash rebound | 0 | 30 | – | – |
-| F4 spot-led | 29 | 100 | -34.81 | -65.03 |
-| F5 unlock short | 5 | 60 | +3.21 | – |
-| F7 Upbit share weekly | 3 | 12 | +1.39 | – |
-| F8 late-session | 28 | 120 | -0.52 | -1.05 |
-| F9 Upbit-listing fade | 4 | 30 | +20.22 | – |
-| F10 pairs divergence | 136 | 60 | -0.82 | -2.49 |
-| F11 Upbit notice momentum | 8 | 30 | +9.35 | +3.19 |
-| F12 fresh burst | 146 | 30 | +0.03 | -1.39 |
-| F13 Upbit-executed notice long | 9 | 30 | -3.75 | -7.67 |
-| F14 Korea-led burst fade (short) | 56 | 30 | +1.01 | -0.27 |
+| F1 Upbit notice | 11 | 15 | +12.14 | -0.08 |
+| F2 pump CNN | 652 | 300 | +0.13 | -1.36 |
+| F3 crash rebound | 33 | 30 | +2.22 | -2.39 |
+| F4 spot-led | 75 | 100 | -41.97 | -58.83 |
+| F5 unlock short | 15 | 60 | +2.61 | -0.51 |
+| F7 Upbit share weekly | 8 | 12 | -0.86 | -3.20 |
+| F8 late-session | 65 | 120 | -0.22 | -0.73 |
+| F9 Upbit-listing fade | 8 | 30 | +18.26 | +7.57 |
+| F10 pairs divergence | 396 | 60 | -0.87 | -2.12 |
+| F11 Upbit notice momentum | 30 | 30 | +3.07 | -1.21 |
+| F12 fresh burst | 428 | 30 | -0.06 | -0.82 |
+| F13 Upbit-executed notice long | 17 | 30 | -2.37 | -6.97 |
+| F14 Korea-led burst fade (short) | 207 | 30 | +0.05 | -0.64 |
 | AR28741da3 upbit_share_24h | 25 | 60 | -2.42 | -3.30 |
 | ARa200b4d5 upbit_share_7d | 25 | 60 | -2.23 | -3.11 |
 | ARd5d71ff6 korea_share_24h | 23 | 60 | -2.00 | -3.11 |
