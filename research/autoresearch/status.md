@@ -1,4 +1,4 @@
-# Autonomous research status - 2026-12-24 11:15 KST
+# Autonomous research status - 2026-12-24 12:15 KST
 
 Hypotheses: 654 tested (4 errors), 0 passed the full rule, 0 queued. Running BHY over all 650 holdout p-values. Families tested: {'method': 306, 'vol': 63, 'price': 63, 'korea': 54, 'volume': 36, 'funding': 27, 'flow': 27, 'oi': 27, 'cross': 27, 'positioning': 18, 'liq': 2}
 
@@ -83,9 +83,9 @@ Hypotheses: 654 tested (4 errors), 0 passed the full rule, 0 queued. Running BHY
 | F9 Upbit-listing fade | 8 | 30 | +18.26 | +7.57 |
 | F10 pairs divergence | 397 | 60 | -0.87 | -2.03 |
 | F11 Upbit notice momentum | 30 | 30 | +3.07 | -1.21 |
-| F12 fresh burst | 428 | 30 | -0.06 | -0.82 |
+| F12 fresh burst | 429 | 30 | -0.07 | -0.75 |
 | F13 Upbit-executed notice long | 17 | 30 | -2.37 | -6.97 |
-| F14 Korea-led burst fade (short) | 207 | 30 | +0.05 | -0.64 |
+| F14 Korea-led burst fade (short) | 208 | 30 | +0.03 | -0.65 |
 | AR28741da3 upbit_share_24h | 26 | 60 | -3.40 | -5.87 |
 | ARa200b4d5 upbit_share_7d | 26 | 60 | -3.50 | -6.65 |
 | ARd5d71ff6 korea_share_24h | 24 | 60 | -2.88 | -5.24 |
