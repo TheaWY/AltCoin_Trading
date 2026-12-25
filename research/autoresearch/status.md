@@ -1,4 +1,4 @@
-# Autonomous research status - 2026-12-25 22:15 KST
+# Autonomous research status - 2026-12-25 23:15 KST
 
 Hypotheses: 654 tested (4 errors), 0 passed the full rule, 0 queued. Running BHY over all 650 holdout p-values. Families tested: {'method': 306, 'vol': 63, 'price': 63, 'korea': 54, 'volume': 36, 'funding': 27, 'flow': 27, 'oi': 27, 'cross': 27, 'positioning': 18, 'liq': 2}
 
@@ -76,7 +76,7 @@ Hypotheses: 654 tested (4 errors), 0 passed the full rule, 0 queued. Running BHY
 | F1 Upbit notice | 11 | 15 | +12.14 | -0.08 |
 | F2 pump CNN | 665 | 300 | +0.14 | -1.38 |
 | F3 crash rebound | 33 | 30 | +2.22 | -2.39 |
-| F4 spot-led | 79 | 100 | -39.26 | -57.90 |
+| F4 spot-led | 80 | 100 | -38.81 | -54.58 |
 | F5 unlock short | 16 | 60 | +2.20 | -0.99 |
 | F7 Upbit share weekly | 9 | 12 | -0.52 | -2.84 |
 | F8 late-session | 67 | 120 | -0.25 | -0.81 |
