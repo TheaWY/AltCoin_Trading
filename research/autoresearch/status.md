@@ -1,4 +1,4 @@
-# Autonomous research status - 2026-12-27 06:15 KST
+# Autonomous research status - 2026-12-27 07:15 KST
 
 Hypotheses: 654 tested (4 errors), 0 passed the full rule, 0 queued. Running BHY over all 650 holdout p-values. Families tested: {'method': 306, 'vol': 63, 'price': 63, 'korea': 54, 'volume': 36, 'funding': 27, 'flow': 27, 'oi': 27, 'cross': 27, 'positioning': 18, 'liq': 2}
 
@@ -74,14 +74,14 @@ Hypotheses: 654 tested (4 errors), 0 passed the full rule, 0 queued. Running BHY
 | test | closed | needed | mean net % | CI low % |
 |---|---|---|---|---|
 | F1 Upbit notice | 11 | 15 | +12.14 | -0.08 |
-| F2 pump CNN | 666 | 300 | +0.15 | -1.15 |
+| F2 pump CNN | 667 | 300 | +0.16 | -1.30 |
 | F3 crash rebound | 33 | 30 | +2.22 | -2.39 |
 | F4 spot-led | 80 | 100 | -38.81 | -54.58 |
 | F5 unlock short | 16 | 60 | +2.20 | -0.99 |
 | F7 Upbit share weekly | 9 | 12 | -0.52 | -2.84 |
 | F8 late-session | 68 | 120 | -0.24 | -0.72 |
 | F9 Upbit-listing fade | 8 | 30 | +18.26 | +7.57 |
-| F10 pairs divergence | 404 | 60 | -0.88 | -1.92 |
+| F10 pairs divergence | 405 | 60 | -0.87 | -2.00 |
 | F11 Upbit notice momentum | 31 | 30 | +2.85 | -1.03 |
 | F12 fresh burst | 436 | 30 | -0.11 | -0.83 |
 | F13 Upbit-executed notice long | 18 | 30 | -2.43 | -7.06 |
