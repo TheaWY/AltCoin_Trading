@@ -1,4 +1,4 @@
-# Autonomous research status - 2027-01-01 08:15 KST
+# Autonomous research status - 2027-01-01 09:15 KST
 
 Hypotheses: 654 tested (4 errors), 0 passed the full rule, 0 queued. Running BHY over all 650 holdout p-values. Families tested: {'method': 306, 'vol': 63, 'price': 63, 'korea': 54, 'volume': 36, 'funding': 27, 'flow': 27, 'oi': 27, 'cross': 27, 'positioning': 18, 'liq': 2}
 
@@ -79,17 +79,17 @@ Hypotheses: 654 tested (4 errors), 0 passed the full rule, 0 queued. Running BHY
 | F4 spot-led | 82 | 100 | -40.98 | -59.34 |
 | F5 unlock short | 16 | 60 | +2.20 | -0.99 |
 | F7 Upbit share weekly | 10 | 12 | -0.38 | -2.37 |
-| F8 late-session | 73 | 120 | -0.28 | -0.75 |
+| F8 late-session | 74 | 120 | -0.28 | -0.74 |
 | F9 Upbit-listing fade | 8 | 30 | +18.26 | +7.57 |
 | F10 pairs divergence | 419 | 60 | -0.98 | -2.14 |
 | F11 Upbit notice momentum | 33 | 30 | +2.47 | -1.54 |
 | F12 fresh burst | 452 | 30 | -0.13 | -0.80 |
 | F13 Upbit-executed notice long | 19 | 30 | -2.57 | -6.76 |
 | F14 Korea-led burst fade (short) | 250 | 30 | +0.08 | -0.54 |
-| AR28741da3 upbit_share_24h | 33 | 60 | -3.49 | -5.50 |
-| ARa200b4d5 upbit_share_7d | 33 | 60 | -3.37 | -5.83 |
-| ARd5d71ff6 korea_share_24h | 31 | 60 | -2.91 | -4.84 |
-| ARb44d336e liq_long_cont_24h | 31 | 60 | +2.04 | +0.35 |
+| AR28741da3 upbit_share_24h | 34 | 60 | -3.45 | -5.26 |
+| ARa200b4d5 upbit_share_7d | 34 | 60 | -3.33 | -5.64 |
+| ARd5d71ff6 korea_share_24h | 32 | 60 | -2.86 | -4.61 |
+| ARb44d336e liq_long_cont_24h | 32 | 60 | +1.99 | +0.44 |
 
 ## Next (queue head) and why
 
